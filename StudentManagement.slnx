@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="StudentManagament.Models/StudentManagament.Models.csproj" />
+  <Project Path="StudentManagament.Test/StudentManagament.Test.csproj" />
+  <Project Path="StudentManagement.Host/StudentManagement.Host.csproj" />
+  <Project Path="StudentManagement/StudentManagement.BL.csproj" />
+  <Project Path="StudentManagementDL/StudentManagementDL.csproj" />
+</Solution>
